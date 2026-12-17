@@ -3,41 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nikolay Spasov, escritor | Libros y biografía</title>
-  <meta name="description" content="Web oficial de Nikolay Spasov, escritor búlgaro en español. Conoce El búlgaro en la pecera, Cómo juegan las orcas, su biografía y sus textos.">
+  <title>Nikolay Spasov, escritor | El búlgaro en la pecera</title>
+  <meta name="description" content="Web oficial de Nikolay Spasov, escritor búlgaro en lengua española. Conoce su biografía y sus novelas El búlgaro en la pecera y Como juegan las orcas.">
   <link rel="canonical" href="https://nikolayspasov.es/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Nikolay Spasov, escritor | Libros y biografía">
-  <meta property="og:description" content="Conoce los libros, la biografía y los textos de Nikolay Spasov.">
+  <meta property="og:description" content="Descubre la biografía y los libros de Nikolay Spasov, escritor búlgaro en español.">
   <meta property="og:url" content="https://nikolayspasov.es/">
+  <meta property="og:image" content="https://nikolayspasov.es/portada%20pk.jpg">
+  <meta property="og:image:alt" content="Portada de El búlgaro en la pecera, novela de Nikolay Spasov">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="logo.png" type="image/png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-5NJ5NR4NRS"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5NJ5NR4NRS');</script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Nikolay Spasov","url":"https://nikolayspasov.es/","jobTitle":"Escritor","sameAs":["https://www.amazon.es/s?k=Nikolay+Spasov"]}
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://nikolayspasov.es/biografia.html#person",
+    "name": "Nikolay Spasov",
+    "url": "https://nikolayspasov.es/biografia.html",
+    "jobTitle": "Escritor",
+    "description": "Escritor búlgaro que escribe en español. Autor de El búlgaro en la pecera y Como juegan las orcas.",
+    "sameAs": ["https://www.amazon.de/Nikolay-Spasov/e/B0GHG3F3K2"]
+  }
   </script>
 </head>
 <body>
-  <header><nav aria-label="Navegación principal"><ul>
-    <li><a href="index.html" aria-current="page">Inicio</a></li><li><a href="biografia.html">Biografía</a></li>
-    <li><a href="libros.html">Libros</a></li><li><a href="capitulos_leidos.html">Capítulos leídos</a></li>
-    <li><a href="contacto.html">Contacto</a></li><li><a href="pecera.html">Notas desde la pecera</a></li>
-  </ul></nav></header>
+  <header>
+    <nav aria-label="Navegación principal"><ul>
+      <li><a href="/" aria-current="page">Inicio</a></li>
+      <li><a href="biografia.html">Biografía</a></li>
+      <li><a href="libros.html">Libros</a></li>
+      <li><a href="capitulos_leidos.html">Capítulos leídos</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="pecera.html">Notas desde la pecera</a></li>
+    </ul></nav>
+  </header>
   <main>
     <section class="hero">
       <h1>Nikolay Spasov, escritor</h1>
-      <p>Escritor búlgaro en español. Autor de <i>El búlgaro en la pecera</i> y <i>Como juegan las orcas</i>.</p>
-      <p><a href="libros.html">Descubre los libros de Nikolay Spasov</a></p>
+      <p>Nikolay Spasov es un escritor búlgaro que escribe en español. Es autor de <i>El búlgaro en la pecera</i> y <i>Como juegan las orcas</i>.</p>
+      <p><a class="boton" href="libros.html">Ver los libros de Nikolay Spasov</a></p>
     </section>
-    <section class="libros">
-      <h2>Libros de Nikolay Spasov</h2>
+    <section class="libros" aria-labelledby="libros-destacados">
+      <h2 id="libros-destacados">Libros de Nikolay Spasov</h2>
       <div class="contenedor-libros">
-        <article class="libro"><a href="https://www.amazon.de/El-b%C3%BAlgaro-pecera-Nikolay-Spasov/dp/B0D4NFVF8K" target="_blank" rel="noopener noreferrer"><img src="portada pk.jpg" alt="Portada de El búlgaro en la pecera, de Nikolay Spasov"></a><h3><i>El búlgaro en la pecera</i></h3><p>Novela sobre identidad y pertenencia.</p><a href="libros.html">Ediciones y detalles del libro</a></article>
-        <article class="libro"><a href="https://www.amazon.es/dp/B0FH5D6LKJ" target="_blank" rel="noopener noreferrer"><img src="1.jpg" alt="Portada de Como juegan las orcas, de Nikolay Spasov"></a><h3><i>Como juegan las orcas</i></h3><p>Conoce la segunda novela de Nikolay Spasov.</p><a href="https://www.amazon.es/dp/B0FH5D6LKJ" target="_blank" rel="noopener noreferrer">Ver en Amazon</a></article>
+        <article class="libro">
+          <a href="libros.html#el-bulgaro-en-la-pecera">
+            <img src="portada pk.jpg" alt="Portada de El búlgaro en la pecera, de Nikolay Spasov" loading="lazy">
+          </a>
+          <h3><i>El búlgaro en la pecera</i></h3>
+          <p>La primera novela de Nikolay Spasov, publicada en 2023. Una historia sobre identidad, migración y pertenencia.</p>
+          <p><a href="libros.html#el-bulgaro-en-la-pecera">Sinopsis y ediciones</a> · <a href="https://www.amazon.de/El-b%C3%BAlgaro-pecera-Nikolay-Spasov/dp/B0D4NFVF8K">Ver en Amazon</a></p>
+        </article>
+        <article class="libro">
+          <a href="libros.html#como-juegan-las-orcas">
+            <img src="1.jpg" alt="Portada de Como juegan las orcas, de Nikolay Spasov" loading="lazy">
+          </a>
+          <h3><i>Como juegan las orcas</i></h3>
+          <p>Una novela de Nikolay Spasov. Consulta su ficha editorial y disponibilidad.</p>
+          <p><a href="libros.html#como-juegan-las-orcas">Detalles del libro</a> · <a href="https://www.amazon.es/dp/B0FH5D6LKJ">Ver en Amazon</a></p>
+        </article>
       </div>
     </section>
-    <section class="libros"><h2>Sobre el autor</h2><p>Nikolay Spasov nació en Lovech, Bulgaria, y vive en Alemania. Escribe en español sobre la identidad, la migración y la pertenencia.</p><p><a href="biografia.html">Leer la biografía de Nikolay Spasov</a></p></section>
+    <section class="biografia" aria-labelledby="sobre-nikolay">
+      <h2 id="sobre-nikolay">Sobre Nikolay Spasov</h2>
+      <p>Nikolay Spasov nació en Lovech, Bulgaria, y se trasladó a España en 2004. Desde 2022 vive en Alemania. Su experiencia entre países y culturas forma parte de los temas que explora en sus libros.</p>
+      <p><a href="biografia.html">Leer la biografía de Nikolay Spasov</a>.</p>
+    </section>
+    <section class="contenido" aria-labelledby="lecturas-y-notas">
+      <h2 id="lecturas-y-notas">Lecturas y notas</h2>
+      <p>Escucha fragmentos de sus textos en <a href="capitulos_leidos.html">Capítulos leídos</a> y consulta sus <a href="pecera.html">Notas desde la pecera</a>.</p>
+    </section>
   </main>
   <footer><p>&copy; 2026 Nikolay Spasov. Todos los derechos reservados.</p></footer>
 </body>
