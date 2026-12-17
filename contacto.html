@@ -1,51 +1,50 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Formulario de contacto del escritor búlgaro Nikolay Spasov.">
-    <title>Contacto - Nikolay Spasov</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Nikolay Spasov, escritor</title>
+  <meta name="description" content="Contacta con Nikolay Spasov para consultas sobre sus libros, propuestas de reseña o entrevista y asuntos editoriales.">
+  <link rel="canonical" href="https://nikolayspasov.es/contacto.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contacto | Nikolay Spasov">
+  <meta property="og:description" content="Consultas sobre los libros y propuestas editoriales para Nikolay Spasov.">
+  <meta property="og:url" content="https://nikolayspasov.es/contacto.html">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <!-- Barra de navegación -->
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="biografia.html">Biografía</a></li>
-                <li><a href="capitulos_leidos.html">Capítulos leídos</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-                <li><a href="pecera.html">Notas desde la pecera</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- Sección de Contacto -->
-    <main>
-        <section class="contacto">
-            <h2>Contacto</h2>
-    <form id="contact-form">
+  <header>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="biografia.html">Biografía</a></li>
+        <li><a href="libros.html">Libros</a></li>
+        <li><a href="capitulos_leidos.html">Capítulos leídos</a></li>
+        <li><a href="pecera.html">Notas desde la pecera</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="contacto">
+      <h1>Contacto con Nikolay Spasov</h1>
+      <p>Para consultas sobre sus libros, propuestas de reseña o entrevista y otros asuntos editoriales, envía un mensaje mediante este formulario.</p>
+      <form id="contact-form">
         <label for="nombre">Nombre:</label>
-        <input type="text" id="nombre" name="nombre" required>
-
+        <input type="text" id="nombre" name="nombre" autocomplete="name" required>
         <label for="email">Correo electrónico:</label>
-        <input type="email" id="email" name="email" required>
-
+        <input type="email" id="email" name="email" autocomplete="email" required>
         <label for="mensaje">Mensaje:</label>
         <textarea id="mensaje" name="mensaje" required></textarea>
-
         <button type="submit">Enviar</button>
-    </form>
-        </section>
-    </main>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-<script type="text/javascript">
-    (function(){
-        emailjs.init("1sMhP12sA8r4wT25k"); 
-    })();
-</script>
-<script src="script1.js"></script>    
+      </form>
+    </section>
+  </main>
+  <footer><p>© 2026 Nikolay Spasov</p></footer>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){ emailjs.init("1sMhP12sA8r4wT25k"); })();
+  </script>
+  <script src="script1.js"></script>
 </body>
 </html>
