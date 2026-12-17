@@ -218,3 +218,233 @@ footer {
     }
 }
 
+
+
+/* Diseño responsive y lectura clara */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: #26332d;
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  position: static;
+  top: auto;
+  width: 100%;
+  padding: 0.6rem 1rem;
+  background: #245c47;
+}
+
+nav ul {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem 1rem;
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a {
+  display: inline-block;
+  padding: 0.35rem 0.2rem;
+  font-size: 1rem;
+  text-underline-offset: 0.2em;
+}
+
+nav ul li a:focus-visible,
+nav ul li a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+main {
+  flex: 1;
+  width: min(100%, 1080px);
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.hero {
+  max-width: 850px;
+  margin: 2rem auto 3rem;
+  padding: 1rem 0;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 1.1rem;
+}
+
+.libros,
+.cuentos {
+  width: min(100%, 1000px);
+  margin: 2rem auto 3rem;
+  padding: 0;
+}
+
+.contenedor-libros,
+.contenedor-cuentos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  justify-content: stretch;
+  gap: 1.5rem;
+}
+
+.libro,
+.cuento,
+.ficha-libro {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid #dfe7e2;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  text-align: left;
+}
+
+.libro img,
+.cuento img {
+  display: block;
+  width: min(100%, 220px);
+  height: auto;
+  margin: 0 auto 1rem;
+}
+
+.ficha-libro {
+  margin: 2rem 0;
+  scroll-margin-top: 6rem;
+}
+
+.portada-libro {
+  display: block;
+  width: min(100%, 220px);
+  height: auto;
+  margin: 0 auto 1.25rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.contenido,
+.biografia,
+.contacto,
+#capitulos-leidos {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+main h1,
+main h2,
+main h3 {
+  line-height: 1.25;
+}
+
+main h2 {
+  margin-top: 2rem;
+}
+
+a {
+  color: #185b42;
+  text-underline-offset: 0.16em;
+}
+
+.boton {
+  display: inline-block;
+  padding: 0.65rem 1rem;
+  border-radius: 6px;
+  background: #245c47;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.boton:hover,
+.boton:focus-visible {
+  background: #174b37;
+  text-decoration: underline;
+}
+
+.video-container iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+}
+
+.contacto form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 640px;
+}
+
+.contacto input,
+.contacto textarea,
+.contacto button {
+  width: 100%;
+  padding: 0.75rem;
+  font: inherit;
+}
+
+footer {
+  position: static;
+  bottom: auto;
+  width: 100%;
+  padding: 1rem;
+  background: #f2f2f2;
+  color: #555;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  nav {
+    padding: 0.4rem 0.55rem;
+  }
+
+  nav ul {
+    gap: 0.15rem 0.65rem;
+  }
+
+  nav ul li a {
+    font-size: 0.9rem;
+  }
+
+  main {
+    padding: 1.35rem 1rem 2rem;
+  }
+
+  .hero {
+    margin: 1rem auto 2rem;
+  }
+
+  .libros,
+  .cuentos {
+    padding: 0;
+  }
+}
