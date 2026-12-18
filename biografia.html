@@ -33,15 +33,18 @@
   </script>
 </head>
 <body>
-  <header>
-    <nav aria-label="Navegación principal"><ul>
-      <li><a href="/">Inicio</a></li>
-      <li><a href="biografia.html" aria-current="page">Biografía</a></li>
-      <li><a href="libros.html">Libros</a></li>
-      <li><a href="capitulos_leidos.html">Capítulos leídos</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-      <li><a href="pecera.html">Notas desde la pecera</a></li>
-    </ul></nav>
+  <header class="site-header">
+    <div class="site-bar">
+      <a class="brand" href="/" aria-label="Nikolay Spasov, inicio"><span class="brand-mark" aria-hidden="true">NS</span><span>Nikolay Spasov</span></a>
+      <nav aria-label="Navegación principal"><ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="libros.html">Libros</a></li>
+        <li><a href="biografia.html" aria-current="page">Biografía</a></li>
+        <li><a href="capitulos_leidos.html">Lecturas</a></li>
+        <li><a href="pecera.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul></nav>
+    </div>
   </header>
   <main class="biografia">
     <h1>Biografía de Nikolay Spasov</h1>
@@ -51,12 +54,17 @@
     <p>En 2007, a los 13 años, Nikolay Spasov recibió su primer premio literario por un relato sobre los derechos humanos, los derechos de la infancia y el respeto hacia los animales.</p>
 
     <h2>Novelas de Nikolay Spasov</h2>
-    <p>En 2023 publicó su primera novela, <i>El búlgaro en la pecera</i>. La obra aborda temas como la identidad, la pertenencia y la influencia del pasado en el presente.</p>
+    <p>En 2023 publicó su primera novela, <a href="el-bulgaro-en-la-pecera.html"><i>El búlgaro en la pecera</i></a>. La obra aborda temas como la identidad, la pertenencia y la influencia del pasado en el presente.</p>
     <p>También es autor de <i>Como juegan las orcas</i>. En esta web puedes consultar información y enlaces de compra para <a href="libros.html">los libros de Nikolay Spasov</a>.</p>
 
     <h2>Lecturas y contacto</h2>
     <p>Escucha fragmentos de sus textos en <a href="capitulos_leidos.html">Capítulos leídos</a> y consulta sus <a href="pecera.html">Notas desde la pecera</a>. Para consultas, entrevistas o propuestas editoriales, visita la página de <a href="contacto.html">contacto</a>.</p>
   </main>
-  <footer><p>&copy; 2026 Nikolay Spasov. Todos los derechos reservados.</p></footer>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 Nikolay Spasov</p>
+      <p><a href="biografia.html">Biografía</a> · <a href="contacto.html">Contacto</a> · <a href="https://www.amazon.de/Nikolay-Spasov/e/B0GHG3F3K2">Perfil de autor en Amazon</a></p>
+    </div>
+  </footer>
 </body>
 </html>
