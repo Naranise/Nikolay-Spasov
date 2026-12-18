@@ -1,450 +1,243 @@
+/* Nikolay Spasov: editorial design */
+:root {
+  color-scheme: light;
+  --ink: #20342c;
+  --muted: #52635a;
+  --green: #245c47;
+  --green-dark: #174333;
+  --paper: #f7f5ef;
+  --surface: #fffefa;
+  --line: #dce3d9;
+  --accent: #aa783c;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    background: #fff;
-    color: #333;
-}
-
-/* Barra de navegación */
-nav {
-    background-color: #4CAF50;
-    padding: 10px 0;
-    position: fixed;
-    top: 0;
-    width: 100%;
-    z-index: 1000;
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    margin: 0;
-    padding: 0;
-}
-
-nav ul li {
-    margin: 0 15px;
-}
-
-nav ul li a {
-    text-decoration: none;
-    color: white;
-    font-weight: bold;
-    font-size: 18px;
-}
-
-nav ul li a:hover {
-    color: #e1e1e1;
-}
-
-/* Sección hero centrada */
-.hero {
-    text-align: center;
-    margin: 150px 20px 50px;
-}
-
-.hero h1 {
-    font-size: 2em;
-    color: #4CAF50;
-}
-
-/* Secciones de libros y cuentos */
-.libros, .cuentos {
-    max-width: 960px;
-    margin: 0 auto 60px;
-    padding: 0 20px;
-}
-
-.libros h2, .cuentos h2 {
-    font-size: 1.8em;
-    margin-bottom: 20px;
-    border-bottom: 2px solid #4CAF50;
-    padding-bottom: 5px;
-}
-
-/* Contenedores en rejilla para libros y cuentos */
-.contenedor-libros, .contenedor-cuentos {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-}
-
-/* Cada libro o cuento */
-.libro, .cuento {
-    flex: 0 1 120px; /* ancho fijo aproximado */
-    text-align: center;
-}
-
-/* Miniaturas */
-.libro img, .cuento img {
-    width: 100%;
-    height: auto;
-    border-radius: 5px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
-    cursor: pointer;
-    transition: transform 0.3s ease;
-}
-
-.libro img:hover, .cuento img:hover {
-    transform: scale(1.05);
-}
-
-/* Pie de página */
-footer {
-    text-align: center;
-    padding: 20px 0;
-    background: #f2f2f2;
-    color: #777;
-    font-size: 0.9em;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-    .hero h1 {
-        font-size: 1.5em;
-        margin: 120px 10px 40px;
-    }
-
-    nav ul li a {
-        font-size: 16px;
-    }
-
-    .libro, .cuento {
-        flex: 0 1 45%;
-    }
-}
-
-@media (max-width: 480px) {
-    .libro, .cuento {
-        flex: 0 1 90%;
-    }
-}
-
-nav ul li a:hover {
-    color: #e1e1e1;
-}
-
-/* Sección hero centrada */
-.hero {
-    text-align: center;
-    margin: 150px 20px 50px;
-}
-
-.hero h1 {
-    font-size: 2em;
-    color: #4CAF50;
-}
-
-/* Secciones de libros y cuentos */
-.libros, .cuentos {
-    max-width: 960px;
-    margin: 0 auto 60px;
-    padding: 0 20px;
-}
-
-.libros h2, .cuentos h2 {
-    font-size: 1.8em;
-    margin-bottom: 20px;
-    border-bottom: 2px solid #4CAF50;
-    padding-bottom: 5px;
-}
-
-/* Contenedores en rejilla para libros y cuentos */
-.contenedor-libros, .contenedor-cuentos {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-}
-
-/* Cada libro o cuento */
-.libro, .cuento {
-    flex: 0 1 120px; /* ancho fijo aproximado */
-    text-align: center;
-}
-
-/* Miniaturas */
-.libro img, .cuento img {
-    width: 100%;
-    height: auto;
-    border-radius: 5px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
-    cursor: pointer;
-    transition: transform 0.3s ease;
-}
-
-.libro img:hover, .cuento img:hover {
-    transform: scale(1.05);
-}
-
-/* Pie de página */
-footer {
-    text-align: center;
-    padding: 20px 0;
-    background: #f2f2f2;
-    color: #777;
-    font-size: 0.9em;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-    .hero h1 {
-        font-size: 1.5em;
-        margin: 120px 10px 40px;
-    }
-
-    nav ul li a {
-        font-size: 16px;
-    }
-
-    .libro, .cuento {
-        flex: 0 1 45%;
-    }
-}
-
-@media (max-width: 480px) {
-    .libro, .cuento {
-        flex: 0 1 90%;
-    }
-}
-
-
-
-/* Diseño responsive y lectura clara */
-* {
-  box-sizing: border-box;
-}
-
-body {
-  color: #26332d;
-  line-height: 1.65;
+  margin: 0;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.7 var(--sans);
 }
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
+a { color: var(--green-dark); text-underline-offset: 0.2em; }
+a:hover { color: var(--green); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
 }
+img { max-width: 100%; height: auto; }
+h1, h2, h3 { line-height: 1.18; }
+h1, h2 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.025em; }
+h1 { font-size: clamp(2.4rem, 5.5vw, 4.5rem); margin: 0.25em 0; }
+h2 { font-size: clamp(1.75rem, 3.2vw, 2.6rem); margin: 0.3em 0 0.55em; }
+h3 { font-size: 1.25rem; margin: 0.25em 0 0.5em; }
+p { margin: 0 0 1em; }
 
-nav {
-  position: static;
-  top: auto;
-  width: 100%;
-  padding: 0.6rem 1rem;
-  background: #245c47;
-}
-
-nav ul {
-  max-width: 1100px;
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.site-bar {
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 0;
+  padding: 0.85rem clamp(1rem, 3vw, 2.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--ink);
+  text-decoration: none;
+  font: 600 1.25rem/1.2 var(--serif);
+  white-space: nowrap;
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  color: var(--surface);
+  background: var(--green);
+  font: 600 0.95rem/1 var(--serif);
+  letter-spacing: 0.04em;
+}
+nav ul {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.3rem 1rem;
-}
-
-nav ul li {
+  gap: 0.15rem 0.7rem;
+  list-style: none;
+  padding: 0;
   margin: 0;
 }
-
-nav ul li a {
+nav a {
   display: inline-block;
-  padding: 0.35rem 0.2rem;
-  font-size: 1rem;
-  text-underline-offset: 0.2em;
+  padding: 0.35rem 0.45rem;
+  border-radius: 0.35rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
 }
-
-nav ul li a:focus-visible,
-nav ul li a:hover {
-  color: #fff;
-  text-decoration: underline;
-}
+nav a:hover, nav a[aria-current="page"] { color: var(--green-dark); background: #e8efe7; }
 
 main {
   flex: 1;
-  width: min(100%, 1080px);
+  width: min(100%, 1200px);
   margin: 0 auto;
-  padding: 2rem 1.25rem 3rem;
+  padding: clamp(1.2rem, 3.5vw, 3rem) clamp(1rem, 3vw, 2.5rem) 4rem;
 }
-
-.hero {
+main.biografia, main.contenido, main.reading-column, .contacto, #capitulos-leidos {
   max-width: 850px;
-  margin: 2rem auto 3rem;
-  padding: 1rem 0;
+  margin-left: auto;
+  margin-right: auto;
 }
-
-.hero h1 {
-  font-size: clamp(2rem, 5vw, 3rem);
-  line-height: 1.2;
+main.biografia, main.contenido, main.reading-column, .contacto, #capitulos-leidos {
+  line-height: 1.75;
 }
-
-.hero p {
-  font-size: 1.1rem;
+main.biografia h2, main.contenido h2, main.reading-column h2 { margin-top: 1.5em; }
+.eyebrow {
+  margin: 0 0 0.65rem;
+  color: var(--green);
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
-
-.libros,
-.cuentos {
-  width: min(100%, 1000px);
-  margin: 2rem auto 3rem;
-  padding: 0;
-}
-
-.contenedor-libros,
-.contenedor-cuentos {
+.lead { color: var(--muted); font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.55; }
+.home-hero, .book-layout {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-  justify-content: stretch;
-  gap: 1.5rem;
+  grid-template-columns: minmax(0, 1.25fr) minmax(220px, 0.75fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding: clamp(1.4rem, 4vw, 3.5rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
 }
-
-.libro,
-.cuento,
-.ficha-libro {
+.book-layout { grid-template-columns: minmax(200px, 0.7fr) minmax(0, 1.3fr); margin: 1.25rem 0 2.5rem; }
+.hero-copy { padding: 0.5rem 0; }
+.cover-stage {
+  display: grid;
+  place-items: center;
   min-width: 0;
-  padding: 1.25rem;
-  border: 1px solid #dfe7e2;
-  border-radius: 12px;
-  background: #fff;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
-  text-align: left;
+  padding: clamp(1.1rem, 3vw, 2.25rem);
+  background: radial-gradient(ellipse at 50% 25%, #f8f6e8, #dce7dc);
+  border: 1px solid #d5e0d4;
+  border-radius: 1rem;
 }
-
-.libro img,
-.cuento img {
+.cover-stage img {
   display: block;
-  width: min(100%, 220px);
-  height: auto;
-  margin: 0 auto 1rem;
+  width: min(100%, 275px);
+  border-radius: 0.25rem;
+  box-shadow: 0 14px 28px rgba(32, 52, 44, 0.20);
 }
-
-.ficha-libro {
-  margin: 2rem 0;
-  scroll-margin-top: 6rem;
-}
-
-.portada-libro {
-  display: block;
-  width: min(100%, 220px);
-  height: auto;
-  margin: 0 auto 1.25rem;
-  border-radius: 6px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
-}
-
-.contenido,
-.biografia,
-.contacto,
-#capitulos-leidos {
-  max-width: 850px;
-  margin: 0 auto;
-}
-
-main h1,
-main h2,
-main h3 {
-  line-height: 1.25;
-}
-
-main h2 {
-  margin-top: 2rem;
-}
-
-a {
-  color: #185b42;
-  text-underline-offset: 0.16em;
-}
-
-.boton {
+.cover-stage a { display: contents; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.65rem; margin: 1.35rem 0 0.8rem; }
+.button, .boton, .contacto button {
   display: inline-block;
-  padding: 0.65rem 1rem;
-  border-radius: 6px;
-  background: #245c47;
-  color: #fff;
-  font-weight: 700;
+  border: 1px solid var(--green);
+  border-radius: 0.55rem;
+  padding: 0.7rem 1rem;
+  background: var(--green);
+  color: white;
+  font: 650 0.95rem/1.4 var(--sans);
   text-decoration: none;
+  cursor: pointer;
 }
-
-.boton:hover,
-.boton:focus-visible {
-  background: #174b37;
-  text-decoration: underline;
+.button:hover, .boton:hover, .contacto button:hover { background: var(--green-dark); color: white; }
+.button.secondary { background: transparent; color: var(--green-dark); }
+.button.secondary:hover { background: #e8efe7; }
+.section-block { margin-top: clamp(2.25rem, 5vw, 4rem); }
+.section-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 0.5rem 1rem; margin-bottom: 1rem; }
+.section-heading h2 { margin-bottom: 0; }
+.book-grid, .theme-grid, .contenedor-libros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1rem;
 }
-
-.video-container iframe {
+.book-card, .ficha-libro, .theme-grid article, .video-container, .home-notes {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  padding: 1.2rem;
+}
+.book-card {
+  display: grid;
+  grid-template-columns: minmax(75px, 0.38fr) minmax(0, 0.62fr);
+  align-items: start;
+  gap: 1.15rem;
+}
+.card-image img, .libro img, .portada-libro {
   display: block;
   width: 100%;
-  max-width: 100%;
-  aspect-ratio: 16 / 9;
-  height: auto;
-  border: 0;
+  border-radius: 0.35rem;
+  box-shadow: 0 4px 12px rgba(32, 52, 44, 0.13);
 }
-
-.contacto form {
-  display: grid;
-  gap: 0.75rem;
-  max-width: 640px;
-}
-
-.contacto input,
-.contacto textarea,
-.contacto button {
+.book-card h3 a { text-decoration: none; }
+.book-card h3 a:hover { text-decoration: underline; }
+.home-notes { padding: clamp(1.3rem, 3vw, 2rem); background: #e8efe7; }
+.breadcrumb { color: var(--muted); font-size: 0.88rem; }
+.byline { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
+.reading-column { width: min(100%, 850px); margin-left: auto; margin-right: auto; }
+.reading-column section { margin: 2.5rem 0; }
+.theme-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
+.theme-grid article p { margin-bottom: 0; }
+.reading-questions li { margin-bottom: 0.65rem; }
+.facts { margin: 1rem 0; border-top: 1px solid var(--line); }
+.facts div { display: grid; grid-template-columns: minmax(120px, 1fr) 1.5fr; gap: 0.75rem; padding: 0.65rem 0; border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 650; }
+.facts dd { margin: 0; }
+.ficha-libro { margin: 1.5rem 0; }
+.portada-libro { width: min(100%, 210px); margin: 0 auto 1.25rem; }
+.ficha-libro ul { padding-left: 1.3rem; }
+.video-container { margin: 1.5rem 0; }
+.video-container iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 0.5rem; }
+.contacto form { display: grid; gap: 0.55rem; max-width: 640px; }
+.contacto label { font-weight: 600; }
+.contacto input, .contacto textarea {
   width: 100%;
   padding: 0.75rem;
+  border: 1px solid #aebeb2;
+  border-radius: 0.45rem;
+  background: var(--surface);
+  color: var(--ink);
   font: inherit;
 }
-
-footer {
-  position: static;
-  bottom: auto;
-  width: 100%;
-  padding: 1rem;
-  background: #f2f2f2;
-  color: #555;
-  text-align: center;
+.contacto textarea { min-height: 9rem; }
+.contacto button { margin-top: 0.5rem; justify-self: start; }
+article time { color: var(--muted); font-size: 0.92rem; }
+.site-footer { border-top: 1px solid var(--line); background: #e9eee6; color: var(--muted); }
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem clamp(1rem, 3vw, 2.5rem);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.3rem 1rem;
+  font-size: 0.9rem;
 }
+.footer-inner p { margin: 0; }
 
-footer p {
-  margin: 0;
+@media (max-width: 700px) {
+  .site-bar { align-items: flex-start; }
+  nav { width: 100%; }
+  nav ul { gap: 0.1rem 0.3rem; }
+  nav a { font-size: 0.88rem; }
+  .home-hero, .book-layout { grid-template-columns: 1fr; }
+  .home-hero .cover-stage, .book-layout .cover-stage { max-width: 360px; width: 100%; margin: 0 auto; }
+  .book-layout .cover-stage { grid-row: 2; }
+  .cover-stage img { max-width: 215px; }
+  .book-card { grid-template-columns: minmax(75px, 0.34fr) minmax(0, 0.66fr); }
 }
-
-@media (max-width: 600px) {
-  nav {
-    padding: 0.4rem 0.55rem;
-  }
-
-  nav ul {
-    gap: 0.15rem 0.65rem;
-  }
-
-  nav ul li a {
-    font-size: 0.9rem;
-  }
-
-  main {
-    padding: 1.35rem 1rem 2rem;
-  }
-
-  .hero {
-    margin: 1rem auto 2rem;
-  }
-
-  .libros,
-  .cuentos {
-    padding: 0;
-  }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
