@@ -13,17 +13,18 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="biografia.html">Biografía</a></li>
+  <header class="site-header">
+    <div class="site-bar">
+      <a class="brand" href="/" aria-label="Nikolay Spasov, inicio"><span class="brand-mark" aria-hidden="true">NS</span><span>Nikolay Spasov</span></a>
+      <nav aria-label="Navegación principal"><ul>
+        <li><a href="/">Inicio</a></li>
         <li><a href="libros.html">Libros</a></li>
-        <li><a href="capitulos_leidos.html">Capítulos leídos</a></li>
-        <li><a href="pecera.html">Notas desde la pecera</a></li>
+        <li><a href="biografia.html">Biografía</a></li>
+        <li><a href="capitulos_leidos.html">Lecturas</a></li>
+        <li><a href="pecera.html">Blog</a></li>
         <li><a href="contacto.html" aria-current="page">Contacto</a></li>
-      </ul>
-    </nav>
+      </ul></nav>
+    </div>
   </header>
   <main>
     <section class="contacto">
@@ -40,7 +41,12 @@
       </form>
     </section>
   </main>
-  <footer><p>© 2026 Nikolay Spasov</p></footer>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 Nikolay Spasov</p>
+      <p><a href="biografia.html">Biografía</a> · <a href="contacto.html">Contacto</a> · <a href="https://www.amazon.de/Nikolay-Spasov/e/B0GHG3F3K2">Perfil de autor en Amazon</a></p>
+    </div>
+  </footer>
   <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
   <script>
     (function(){ emailjs.init("1sMhP12sA8r4wT25k"); })();
