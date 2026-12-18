@@ -31,53 +31,69 @@
   </script>
 </head>
 <body>
-  <header>
-    <nav aria-label="Navegación principal"><ul>
-      <li><a href="/" aria-current="page">Inicio</a></li>
-      <li><a href="biografia.html">Biografía</a></li>
-      <li><a href="libros.html">Libros</a></li>
-      <li><a href="capitulos_leidos.html">Capítulos leídos</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-      <li><a href="pecera.html">Notas desde la pecera</a></li>
-    </ul></nav>
+  <header class="site-header">
+    <div class="site-bar">
+      <a class="brand" href="/" aria-label="Nikolay Spasov, inicio"><span class="brand-mark" aria-hidden="true">NS</span><span>Nikolay Spasov</span></a>
+      <nav aria-label="Navegación principal"><ul>
+        <li><a href="/" aria-current="page">Inicio</a></li>
+        <li><a href="libros.html">Libros</a></li>
+        <li><a href="biografia.html">Biografía</a></li>
+        <li><a href="capitulos_leidos.html">Lecturas</a></li>
+        <li><a href="pecera.html">Blog</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul></nav>
+    </div>
   </header>
   <main>
-    <section class="hero">
-      <h1>Nikolay Spasov, escritor</h1>
-      <p>Nikolay Spasov es un escritor búlgaro que escribe en español. Es autor de <i>El búlgaro en la pecera</i> y <i>Como juegan las orcas</i>.</p>
-      <p><a class="boton" href="libros.html">Ver los libros de Nikolay Spasov</a></p>
+    <section class="home-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Escritor búlgaro · Literatura en español</p>
+        <h1>Nikolay Spasov</h1>
+        <p class="lead">Novelas y notas sobre el viaje, la identidad y la búsqueda de un lugar al que pertenecer.</p>
+        <div class="actions">
+          <a class="button" href="el-bulgaro-en-la-pecera.html">Descubrir El búlgaro en la pecera</a>
+          <a class="button secondary" href="biografia.html">Conocer al autor</a>
+        </div>
+      </div>
+      <div class="cover-stage">
+        <a href="el-bulgaro-en-la-pecera.html"><img src="portada pk.jpg" alt="Portada de El búlgaro en la pecera, de Nikolay Spasov"></a>
+      </div>
     </section>
-    <section class="libros" aria-labelledby="libros-destacados">
-      <h2 id="libros-destacados">Libros de Nikolay Spasov</h2>
-      <div class="contenedor-libros">
-        <article class="libro">
-          <a href="libros.html#el-bulgaro-en-la-pecera">
-            <img src="portada pk.jpg" alt="Portada de El búlgaro en la pecera, de Nikolay Spasov" loading="lazy">
-          </a>
-          <h3><i>El búlgaro en la pecera</i></h3>
-          <p>La primera novela de Nikolay Spasov, publicada en 2023. Una historia sobre identidad, migración y pertenencia.</p>
-          <p><a href="libros.html#el-bulgaro-en-la-pecera">Sinopsis y ediciones</a> · <a href="https://www.amazon.de/El-b%C3%BAlgaro-pecera-Nikolay-Spasov/dp/B0D4NFVF8K">Ver en Amazon</a></p>
+    <section class="section-block" aria-labelledby="libros">
+      <div class="section-heading">
+        <div><p class="eyebrow">Biblioteca</p><h2 id="libros">Libros de Nikolay Spasov</h2></div>
+        <a href="libros.html">Ver la biblioteca →</a>
+      </div>
+      <div class="book-grid">
+        <article class="book-card">
+          <a class="card-image" href="el-bulgaro-en-la-pecera.html"><img src="portada pk.jpg" alt="Portada de El búlgaro en la pecera" loading="lazy"></a>
+          <div><p class="eyebrow">Novela</p><h3><a href="el-bulgaro-en-la-pecera.html">El búlgaro en la pecera</a></h3>
+          <p>Konstantin emprende un viaje por Europa que pone a prueba su idea de libertad y hogar.</p>
+          <a href="el-bulgaro-en-la-pecera.html">Sinopsis y guía de lectura →</a></div>
         </article>
-        <article class="libro">
-          <a href="libros.html#como-juegan-las-orcas">
-            <img src="1.jpg" alt="Portada de Como juegan las orcas, de Nikolay Spasov" loading="lazy">
-          </a>
-          <h3><i>Como juegan las orcas</i></h3>
-          <p>Una novela de Nikolay Spasov. Consulta su ficha editorial y disponibilidad.</p>
-          <p><a href="libros.html#como-juegan-las-orcas">Detalles del libro</a> · <a href="https://www.amazon.es/dp/B0FH5D6LKJ">Ver en Amazon</a></p>
+        <article class="book-card">
+          <a class="card-image" href="libros.html#como-juegan-las-orcas"><img src="1.jpg" alt="Portada de Como juegan las orcas" loading="lazy"></a>
+          <div><p class="eyebrow">Novela</p><h3><a href="libros.html#como-juegan-las-orcas">Como juegan las orcas</a></h3>
+          <p>Otra novela de Nikolay Spasov, publicada en español.</p>
+          <a href="libros.html#como-juegan-las-orcas">Ver ficha del libro →</a></div>
         </article>
       </div>
     </section>
-    <section class="biografia" aria-labelledby="sobre-nikolay">
-      <h2 id="sobre-nikolay">Sobre Nikolay Spasov</h2>
-      <p>Nikolay Spasov nació en Lovech, Bulgaria, y se trasladó a España en 2004. Desde 2022 vive en Alemania. Su experiencia entre países y culturas forma parte de los temas que explora en sus libros.</p>
-      <p><a href="biografia.html">Leer la biografía de Nikolay Spasov</a>.</p>
+    <section class="section-block home-notes" aria-labelledby="notas">
+      <div><p class="eyebrow">Notas desde la pecera</p><h2 id="notas">Para mis compatriotas</h2>
+      <p>Una reflexión sobre la emigración búlgara, la vida entre España y Bulgaria y el deseo de dar voz a quienes emigran.</p>
+      <a href="pecera.html">Leer la nota →</a></div>
     </section>
-    <section class="contenido" aria-labelledby="lecturas-y-notas">
-      <h2 id="lecturas-y-notas">Lecturas y notas</h2>
-      <p>Escucha fragmentos de sus textos en <a href="capitulos_leidos.html">Capítulos leídos</a> y consulta sus <a href="pecera.html">Notas desde la pecera</a>.</p>
+    <section class="section-block">
+      <h2>Lecturas en voz alta</h2>
+      <p>Escucha a Nikolay Spasov leer fragmentos de sus textos en <a href="capitulos_leidos.html">la sección de lecturas</a>.</p>
     </section>
   </main>
-  <footer><p>&copy; 2026 Nikolay Spasov. Todos los derechos reservados.</p></footer>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 Nikolay Spasov</p>
+      <p><a href="biografia.html">Biografía</a> · <a href="contacto.html">Contacto</a> · <a href="https://www.amazon.de/Nikolay-Spasov/e/B0GHG3F3K2">Perfil de autor en Amazon</a></p>
+    </div>
+  </footer>
 </body>
 </html>
