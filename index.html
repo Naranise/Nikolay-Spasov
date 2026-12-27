@@ -7,12 +7,17 @@
   <meta name="description" content="Web oficial de Nikolay Spasov, escritor búlgaro en lengua española. Conoce su biografía y sus novelas El búlgaro en la pecera y Como juegan las orcas.">
   <link rel="canonical" href="https://nikolayspasov.es/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nikolay Spasov">
+  <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="Nikolay Spasov, escritor | Libros y biografía">
   <meta property="og:description" content="Descubre la biografía y los libros de Nikolay Spasov, escritor búlgaro en español.">
   <meta property="og:url" content="https://nikolayspasov.es/">
   <meta property="og:image" content="https://nikolayspasov.es/portada%20pk.jpg">
   <meta property="og:image:alt" content="Portada de El búlgaro en la pecera, novela de Nikolay Spasov">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://nikolayspasov.es/portada%20pk.jpg">
+  <meta name="twitter:image:alt" content="Portada de El búlgaro en la pecera, novela de Nikolay Spasov">
+  <meta name="theme-color" content="#245c47">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="logo.png" type="image/png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-5NJ5NR4NRS"></script>
@@ -20,13 +25,31 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": "https://nikolayspasov.es/biografia.html#person",
-    "name": "Nikolay Spasov",
-    "url": "https://nikolayspasov.es/biografia.html",
-    "jobTitle": "Escritor",
-    "description": "Escritor búlgaro que escribe en español. Autor de El búlgaro en la pecera y Como juegan las orcas.",
-    "sameAs": ["https://www.amazon.de/Nikolay-Spasov/e/B0GHG3F3K2"]
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://nikolayspasov.es/#website",
+        "name": "Nikolay Spasov",
+        "url": "https://nikolayspasov.es/",
+        "inLanguage": "es",
+        "description": "Web oficial de Nikolay Spasov, escritor búlgaro que escribe en español.",
+        "publisher": {
+          "@id": "https://nikolayspasov.es/biografia.html#person"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://nikolayspasov.es/biografia.html#person",
+        "name": "Nikolay Spasov",
+        "url": "https://nikolayspasov.es/biografia.html",
+        "jobTitle": "Escritor",
+        "description": "Escritor búlgaro que escribe en español. Autor de El búlgaro en la pecera y Como juegan las orcas.",
+        "sameAs": [
+          "https://www.amazon.de/Nikolay-Spasov/e/B0GHG3F3K2"
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -56,7 +79,7 @@
         </div>
       </div>
       <div class="cover-stage">
-        <a href="el-bulgaro-en-la-pecera.html"><img src="portada pk.jpg" alt="Portada de El búlgaro en la pecera, de Nikolay Spasov"></a>
+        <a href="el-bulgaro-en-la-pecera.html"><img src="portada pk.jpg" alt="Portada de El búlgaro en la pecera, de Nikolay Spasov" width="484" height="687" fetchpriority="high" decoding="async"></a>
       </div>
     </section>
     <section class="section-block" aria-labelledby="libros">
@@ -66,13 +89,13 @@
       </div>
       <div class="book-grid">
         <article class="book-card">
-          <a class="card-image" href="el-bulgaro-en-la-pecera.html"><img src="portada pk.jpg" alt="Portada de El búlgaro en la pecera" loading="lazy"></a>
+          <a class="card-image" href="el-bulgaro-en-la-pecera.html"><img src="portada pk.jpg" alt="Portada de El búlgaro en la pecera" width="484" height="687" loading="lazy" decoding="async"></a>
           <div><p class="eyebrow">Novela</p><h3><a href="el-bulgaro-en-la-pecera.html">El búlgaro en la pecera</a></h3>
           <p>Konstantin emprende un viaje por Europa que pone a prueba su idea de libertad y hogar.</p>
           <a href="el-bulgaro-en-la-pecera.html">Sinopsis y guía de lectura →</a></div>
         </article>
         <article class="book-card">
-          <a class="card-image" href="como-juegan-las-orcas.html"><img src="1.jpg" alt="Portada de Como juegan las orcas" loading="lazy"></a>
+          <a class="card-image" href="como-juegan-las-orcas.html"><img src="1.jpg" alt="Portada de Como juegan las orcas" width="2245" height="3179" loading="lazy" decoding="async"></a>
           <div><p class="eyebrow">Novela</p><h3><a href="como-juegan-las-orcas.html">Como juegan las orcas</a></h3>
           <p>Diez trabajadores intentan crear una inteligencia artificial capaz de comprender todo lenguaje humano.</p>
           <a href="como-juegan-las-orcas.html">Ver ficha del libro →</a></div>
